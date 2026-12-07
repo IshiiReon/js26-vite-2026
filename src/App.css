@@ -1,3 +1,16 @@
 h2 {
+<<<<<<< HEAD
     color: red;
 }
+=======
+  color: blue;
+}
+
+button {
+  background: green;
+}
+
+.red {
+  color: red;
+}
+>>>>>>> 5990b7954c0d26ad7a5e0fa15ab3cc90cc5056c9
